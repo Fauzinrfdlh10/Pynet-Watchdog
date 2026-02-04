@@ -1,0 +1,92 @@
+[
+  {
+    "timestamp": "2026-01-24 15:03:29",
+    "host": "1.1.1.1",
+    "status": "OFFLINE",
+    "latency": null,
+    "packet_loss": 100.0,
+    "issue_type": "CONNECTION_LOST",
+    "issue_message": "Host 1.1.1.1 tidak dapat dijangkau"
+  },
+  {
+    "timestamp": "2026-01-24 15:03:30",
+    "host": "192.168.1.41",
+    "status": "ONLINE",
+    "latency": 0.4258155822753906,
+    "packet_loss": 0.0,
+    "issue_type": null,
+    "issue_message": null
+  },
+  {
+    "timestamp": "2026-01-24 15:03:41",
+    "host": "192.0.2.1",
+    "status": "OFFLINE",
+    "latency": null,
+    "packet_loss": 100.0,
+    "issue_type": "CONNECTION_LOST",
+    "issue_message": "Host 192.0.2.1 tidak dapat dijangkau"
+  },
+  {
+    "timestamp": "2026-01-24 15:03:59",
+    "host": "203.0.113.1",
+    "status": "OFFLINE",
+    "latency": null,
+    "packet_loss": 100.0,
+    "issue_type": "CONNECTION_LOST",
+    "issue_message": "Host 203.0.113.1 tidak dapat dijangkau"
+  },
+  {
+    "timestamp": "2026-01-24 15:04:09",
+    "host": "198.51.100.1",
+    "status": "OFFLINE",
+    "latency": null,
+    "packet_loss": 100.0,
+    "issue_type": "CONNECTION_LOST",
+    "issue_message": "Host 198.51.100.1 tidak dapat dijangkau"
+  },
+  {
+    "timestamp": "2026-01-24 15:04:19",
+    "host": "192.168.1.0",
+    "status": "OFFLINE",
+    "latency": null,
+    "packet_loss": 100.0,
+    "issue_type": "CONNECTION_LOST",
+    "issue_message": "Host 192.168.1.0 tidak dapat dijangkau"
+  },
+  {
+    "timestamp": "2026-01-24 15:04:35",
+    "host": "1.1.1.1",
+    "status": "OFFLINE",
+    "latency": null,
+    "packet_loss": 100.0,
+    "issue_type": "CONNECTION_LOST",
+    "issue_message": "Host 1.1.1.1 tidak dapat dijangkau"
+  },
+  {
+    "timestamp": "2026-01-24 15:04:36",
+    "host": "192.168.1.41",
+    "status": "ONLINE",
+    "latency": 0.8420944213867188,
+    "packet_loss": 0.0,
+    "issue_type": null,
+    "issue_message": null
+  },
+  {
+    "timestamp": "2026-01-24 15:04:42",
+    "host": "192.0.2.1",
+    "status": "OFFLINE",
+    "latency": null,
+    "packet_loss": 100.0,
+    "issue_type": "CONNECTION_LOST",
+    "issue_message": "Host 192.0.2.1 tidak dapat dijangkau"
+  },
+  {
+    "timestamp": "2026-01-24 15:04:52",
+    "host": "203.0.113.1",
+    "status": "OFFLINE",
+    "latency": null,
+    "packet_loss": 100.0,
+    "issue_type": "CONNECTION_LOST",
+    "issue_message": "Host 203.0.113.1 tidak dapat dijangkau"
+  }
+]

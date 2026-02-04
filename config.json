@@ -1,0 +1,47 @@
+{
+    "targets": [
+        {
+            "ip": "1.1.1.1",
+            "email": "",
+            "name": ""
+        },
+        {
+            "ip": "192.168.1.41",
+            "email": "",
+            "name": ""
+        },
+        {
+            "ip": "192.0.2.1",
+            "email": "firnamalia28@gmail.com",
+            "name": "firna"
+        },
+        {
+            "ip": "203.0.113.1",
+            "email": "firnamalia63@gmail.com",
+            "name": "pirnanas"
+        },
+        {
+            "ip": "198.51.100.1",
+            "email": "ujipirna07@gmail.com",
+            "name": "fauzi"
+        },
+        {
+            "ip": "192.168.1.0",
+            "email": "mochammadfahrurozi14@gmail.com",
+            "name": "fahru"
+        }
+    ],
+    "interval": 5,
+    "latency_threshold": 200,
+    "packet_loss_threshold": 20,
+    "email": {
+        "enabled": true,
+        "smtp_server": "smtp.gmail.com",
+        "smtp_port": 587,
+        "sender_email": "nurfadilahmfauzi@gmail.com",
+        "sender_password": "yrji qgyu imop lhiv",
+        "recipient_email": "firnamalia28@gmail.com"
+    },
+    "log_file": "network_log.txt",
+    "auto_start": false
+}
